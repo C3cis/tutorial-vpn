@@ -4,7 +4,7 @@
 
 Guia passo a passo para instalar e conectar uma VPN em cada sistema operacional, com um painel em que a equipe edita todo o conteúdo sem mexer no código.
 
-Desenvolvi este projeto no meu estágio no CBPF (Centro Brasileiro de Pesquisas Físicas), com a mentoria e a revisão da equipe web.
+Desenvolvi este projeto como bolsista no CBPF (Centro Brasileiro de Pesquisas Físicas), com a mentoria e a revisão da equipe web.
 
 > **Versão de portfólio.** Publicada com autorização. A integração com o login da instituição foi retirada, e endereços e configurações foram trocados por exemplos. O histórico interno de commits e o conteúdo do tutorial não foram incluídos.
 
