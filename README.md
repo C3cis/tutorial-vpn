@@ -54,6 +54,14 @@ app/
 
 Fiz o guia, o painel de edição, o envio de arquivos e a adaptação para telas menores. A equipe web me orientou na arquitetura, no login único e na infraestrutura, e contribuiu com ajustes e com a publicação.
 
+## Equipe
+
+- **Cecília Russano:** guia, painel de edição, envio de arquivos e responsividade
+- **Gabriel Rosa:** verificação de saúde do serviço, aviso de nova versão, atualização de dependências e publicação de versões
+- **Rafael Curi Leonardo:** abertura do tutorial no sistema de quem acessa, ajustes de acesso ao painel, limpeza pós-migração e publicação das primeiras versões
+
+O histórico interno de commits não foi publicado, por isso estas contribuições não aparecem na lista de commits.
+
 ## O que aprendi
 
 - Separar rascunho e conteúdo publicado
