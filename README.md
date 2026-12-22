@@ -1,5 +1,7 @@
 # Tutorial de VPN
 
+![Tutorial de VPN: instalação e conexão em cada sistema](.github/capa.png)
+
 Guia passo a passo para instalar e conectar uma VPN em cada sistema operacional, com um painel em que a equipe edita todo o conteúdo sem mexer no código.
 
 Desenvolvi este projeto no meu estágio no CBPF (Centro Brasileiro de Pesquisas Físicas), com a mentoria e a revisão da equipe web.
